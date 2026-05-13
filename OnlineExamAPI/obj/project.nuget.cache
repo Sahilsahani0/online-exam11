@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "NL4wdhcB4uE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sahil.k_droisys\\OnlineExam.API\\OnlineExamAPI\\OnlineExamAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sahil.k_droisys\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "C:\\Users\\sahil.k_droisys\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
