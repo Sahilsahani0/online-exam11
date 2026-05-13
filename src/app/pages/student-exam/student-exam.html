@@ -1,0 +1,27 @@
+<div class="exam-container">
+
+  <h1>Online Exam</h1>
+
+  <div
+    class="question-card"
+    *ngFor="let q of questions">
+
+    <h3>
+      {{ q.questionText }}
+    </h3>
+
+    <ul>
+
+      <li>{{ q.optionA }}</li>
+
+      <li>{{ q.optionB }}</li>
+
+      <li>{{ q.optionC }}</li>
+
+      <li>{{ q.optionD }}</li>
+
+    </ul>
+
+  </div>
+
+</div>
